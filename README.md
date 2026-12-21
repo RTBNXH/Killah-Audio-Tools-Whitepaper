@@ -1,3 +1,4 @@
+<img width="1536" height="1024" alt="Killah Audio Tools KAT" src="https://github.com/user-attachments/assets/e3fb6e3f-6389-4591-af76-b27ce6cbdcac" />
 Introducing the KILLAH AUDIO TOOLS (KAT) Blockchain White Paper. 
 
 This is more than another blockchain project. It’s a vision built around digital ownership, creative freedom, decentralized infrastructure, and the ability to build without waiting for permission.
